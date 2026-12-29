@@ -1,0 +1,91 @@
+.wallets {
+  display: grid;
+  gap: 8px;
+}
+
+.wallets .error {
+  color: var(--negative);
+}
+
+.connected {
+  display: flex;
+  gap: 12px;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.connected button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.connected button:hover {
+  text-decoration: underline;
+}
+
+.card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.card-top h2 {
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.connect-panel {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.tokens {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tokens li {
+  display: grid;
+  grid-template-columns: 36px 1fr auto auto;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+.tokens li:last-child {
+  padding-bottom: 0;
+}
+
+.token-mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.07);
+  font-weight: 600;
+}
+
+.tokens strong {
+  display: block;
+  font-weight: 500;
+}
+
+.tokens small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.balance {
+  margin-right: 4px;
+  font-variant-numeric: tabular-nums;
+}

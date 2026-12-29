@@ -1,0 +1,146 @@
+.wallets {
+  display: grid;
+  gap: 8px;
+}
+
+.wallets .error {
+  color: var(--negative);
+}
+
+.connected {
+  display: flex;
+  gap: 12px;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.connected button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.connected button:hover {
+  text-decoration: underline;
+}
+
+.card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.market h2 {
+  margin: 16px 0 20px;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.tag {
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0 0 8px;
+  color: var(--muted);
+}
+
+.choice {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+  color: var(--text);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.choice span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.choice:hover {
+  background: rgb(255 255 255 / 0.09);
+}
+
+.choice[aria-pressed="true"] {
+  border-color: var(--positive);
+  background: rgb(31 207 155 / 0.12);
+}
+
+.payout {
+  display: flex;
+  justify-content: space-between;
+}
+
+.payout strong {
+  color: var(--text);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The part this demo is about: from no money to a placed bet. */
+
+.funding {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.progress {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+  list-style: none;
+}
+
+.progress li {
+  padding-top: 8px;
+  border-top: 2px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.progress li.done {
+  border-color: var(--positive);
+}
+
+.progress li[aria-current="step"] {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.funding h3 {
+  margin-bottom: 4px;
+  font-size: 18px;
+  line-height: 26px;
+}
+
+.actions {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
